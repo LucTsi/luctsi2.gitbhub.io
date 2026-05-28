@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FreshBox Prenumeration – Enkelt att äta rätt varje vecka</title>
+  <meta name="description" content="Sätt upp en prenumeration på FreshBox matlådor och få hälsosam mat levererad regelbundet i Stockholm.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main>
+    <section class="section" aria-labelledby="subscription-title">
+      <div class="container">
+        <header class="section-heading">
+          <span class="eyebrow">Prenumeration</span>
+          <h1 id="subscription-title">Prenumerera på FreshBox och få energi varje vecka</h1>
+          <p class="section-intro">Välj ett abonnemang som passar din vardag. Vi levererar färdiga matlådor som är redo att värmas, näringsberäknade och framtagna för att ge balans i din vecka.</p>
+        </header>
+
+        <div class="subscription-grid">
+          <div>
+            <div class="subscription-visual">
+              <img src="images/prembeld.webp" alt="Illustration av FreshBox prenumeration" width="526" height="299">
+            </div>
+            <div class="pricing-grid">
+              <article class="pricing-card">
+                <h3>Fyraveckors paket</h3>
+                <p class="pricing-value">4 leveranser</p>
+                <ul class="pricing-features">
+                  <li>20 matlådor</li>
+                  <li>Full flexibilitet i menyval</li>
+                  <li>Extra förmånliga priser</li>
+                </ul>
+                <p>Passar dig som vill ha tydlig struktur och bra variation varje vecka.</p>
+              </article>
+              <article class="pricing-card">
+                <h3>Veckopaket</h3>
+                <p class="pricing-value">1-2 leveranser</p>
+                <ul class="pricing-features">
+                  <li>6-10 matlådor</li>
+                  <li>Snabba justeringar</li>
+                  <li>Lätt att pausa vid behov</li>
+                </ul>
+                <p>Bra för personer som vill testa prenumeration utan långa åtaganden.</p>
+              </article>
+              <article class="pricing-card">
+                <h3>Flexibelt paket</h3>
+                <p class="pricing-value">Välj själv</p>
+                <ul class="pricing-features">
+                  <li>Skapa din egen veckoplan</li>
+                  <li>Byt rätter varje gång</li>
+                  <li>Avbryt när du vill</li>
+                </ul>
+                <p>För dig som vill bestämma varje vecka och behålla friheten.</p>
+              </article>
+            </div>
+          </div>
+
+          <aside class="form-card" aria-labelledby="form-title">
+            <h2 id="form-title">Börja din prenumeration</h2>
+            <form id="subscription-form" class="subscription-form" novalidate>
+              <div class="form-group">
+                <label for="name">Namn</label>
+                <input id="name" name="name" type="text" required aria-required="true" placeholder="Ditt namn">
+              </div>
+              <div class="form-group">
+                <label for="email">E-post</label>
+                <input id="email" name="email" type="email" required aria-required="true" placeholder="mejladress@example.com">
+              </div>
+              <div class="form-group">
+                <label for="address">Leveransadress</label>
+                <input id="address" name="address" type="text" required aria-required="true" placeholder="Gatuadress, postnummer, ort">
+              </div>
+              <div class="form-group">
+                <label for="plan">Välj paket</label>
+                <select id="plan" name="plan" required aria-required="true">
+                  <option value="">Välj paket</option>
+                  <option value="4veckor">Fyraveckors paket</option>
+                  <option value="veckopaket">Veckopaket</option>
+                  <option value="flexibel">Flexibelt paket</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="day">Föredragen leveransdag</label>
+                <select id="day" name="day">
+                  <option value="måndag">Måndag</option>
+                  <option value="tisdag">Tisdag</option>
+                  <option value="onsdag">Onsdag</option>
+                  <option value="torsdag">Torsdag</option>
+                  <option value="fredag">Fredag</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="notes">Önskemål</label>
+                <textarea id="notes" name="notes" placeholder="Ange allergier eller specialönskemål"></textarea>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn-primary">Skicka förfrågan</button>
+              </div>
+            </form>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="init.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

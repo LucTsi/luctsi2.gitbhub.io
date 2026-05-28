@@ -1,0 +1,57 @@
+﻿<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FreshBox Meny – Hälsosamma matlådor i Stockholm</title>
+  <meta name="description" content="Välj mellan FreshBox populära färdiga maträtter. Klicka på en rätt för att se näringsinformation och ingredienser.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main>
+    <section class="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <header class="section-heading">
+          <h1 id="menu-title">Veckans meny</h1>
+          <p class="section-intro">Välj mellan färska matlådor som är framtagna för god smak, näringsbalans och smidig leverans i Stockholm.</p>
+        </header>
+
+        <div class="menu-grid">
+          <article class="menu-item" tabindex="0" data-title="Kyckling Sallad" data-description="Grillad kyckling serveras med quinoa, avokado, krispig romansallad och citronvinaigrette." data-ingredients="Kyckling, quinoa, avokado, romansallad, gurka, tomat, citron, olivolja." data-nutrition="Protein 35 g · Kolhydrater 45 g · Fett 20 g · 520 kcal" data-image="images/chicken-bowl.webp">
+            <img src="images/chicken-bowl.webp" alt="Kyckling sallad med quinoa" class="menu-item-image">
+            <div class="menu-item-content">
+              <h2>Kyckling Sallad</h2>
+              <p>Proteinrik sallad med grillad kyckling och quinoa.</p>
+              <button type="button" class="btn-tertiary menu-details-button">Visa näringsinfo</button>
+            </div>
+          </article>
+
+          <article class="menu-item" tabindex="0" data-title="Grillad lax med quinoa" data-description="Ugnsbakad lax med quinoa, broccoli och en lätt citron-dillsås för en fyllig och fräsch måltid." data-ingredients="Lax, quinoa, broccoli, citron, dill, grönkål, kryddor." data-nutrition="Protein 40 g · Kolhydrater 30 g · Fett 25 g · 560 kcal" data-image="images/salmon-bowl.webp">
+            <img src="images/salmon-bowl.webp" alt="Laxportion med quinoa och grönsaker" class="menu-item-image">
+            <div class="menu-item-content">
+              <h2>Grillad lax med quinoa</h2>
+              <p>Omega-3-rik lax med fullkorn och grönt.</p>
+              <button type="button" class="btn-tertiary menu-details-button">Visa näringsinfo</button>
+            </div>
+          </article>
+
+          <article class="menu-item" tabindex="0" data-title="Vegansk bönbowl" data-description="En växtbaserad bowl med svarta bönor, sötpotatis, kålsallad och tahinidressing." data-ingredients="Svarta bönor, sötpotatis, rödkål, tahini, avokado, lime, fullkornsris." data-nutrition="Protein 25 g · Kolhydrater 50 g · Fett 15 g · 480 kcal" data-image="images/veggie-bowl.jpg">
+            <img src="images/veggie-bowl.jpg" alt="Vegansk bönbowl med grönsaker" class="menu-item-image">
+            <div class="menu-item-content">
+              <h2>Vegansk bönbowl</h2>
+              <p>Näringspackad växtbaserad lunch med fullkorn.</p>
+              <button type="button" class="btn-tertiary menu-details-button">Visa näringsinfo</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="init.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
